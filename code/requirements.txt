@@ -1,3 +1,2 @@
-numpy==1.21.5
-scipy==1.4.1
-scikit-learn==1.0.2
+# Run pip from the repository root.
+-e ./src[notebook]

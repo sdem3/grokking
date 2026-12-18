@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grokking"
+version = "0.1.0"
+description = "Training dynamics and information estimates for grokking experiments"
+readme = "README.rst"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/sdem3/grokking"
+
+[project.optional-dependencies]
+notebook = [
+    "jupyterlab==4.7.0",
+    "ipykernel==7.4.0",
+    "papermill==2.7.0",
+]
+estimators = [
+    "umap-learn==0.6.0",
+    "flow-matching==1.0.10",
+    "torchdiffeq==0.2.5",
+    "mutinfo @ https://github.com/VanessB/mutinfo/archive/c2ab3bf8c5cc78986f2d520858895d588ee78b81.zip",
+    "fmmi @ https://github.com/VanessB/pytorch-fmmi/archive/f62e3a9314dd71892876d303a0cfa401623d2e7b.zip",
+]
+
+[tool.setuptools]
+packages = ["grokking"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.package-data]
+grokking = ["*.mplstyle"]
