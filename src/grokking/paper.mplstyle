@@ -1,0 +1,21 @@
+font.size: 10
+font.family: DejaVu Serif, DejaVu Sans
+mathtext.fontset: stix
+axes.linewidth: 0.6
+axes.spines.top: False
+axes.spines.right: False
+axes.titleweight: bold
+axes.labelcolor: 23384a
+axes.formatter.useoffset: False
+axes.grid: True
+axes.grid.axis: y
+axes.axisbelow: True
+grid.alpha: 0.18
+grid.linewidth: 0.6
+xtick.labelsize: 9
+ytick.labelsize: 9
+axes.prop_cycle: cycler('color', ['1765b6', 'dc681e', '00806b', '8755ad', 'cd284b', '765d48', '263746'])
+legend.frameon: False
+legend.handlelength: 2.6
+pdf.fonttype: 42
+svg.fonttype: none

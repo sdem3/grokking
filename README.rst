@@ -1,40 +1,25 @@
-|test| |codecov| |docs|
-
-.. |test| image:: https://github.com/intsystems/ProjectTemplate/workflows/test/badge.svg
-    :target: https://github.com/intsystems/ProjectTemplate/tree/master
-    :alt: Test status
-    
-.. |codecov| image:: https://img.shields.io/codecov/c/github/intsystems/ProjectTemplate/master
-    :target: https://app.codecov.io/gh/intsystems/ProjectTemplate
-    :alt: Test coverage
-    
-.. |docs| image:: https://github.com/intsystems/ProjectTemplate/workflows/docs/badge.svg
-    :target: https://intsystems.github.io/ProjectTemplate/
-    :alt: Docs status
-
-
 .. class:: center
 
     :Название исследуемой задачи: Механизм гроккинга через призму информационного бутылочного горлышка
     :Тип научной работы: НИР
-    :Автор: Имя Отчество Фамилия
+    :Автор: Дементьев Сергей Андреевич
     :Научный руководитель: Бутаков Иван Дмитриевич
     :Научный консультант(при наличии): Бутаков Иван Дмитриевич
 
 Abstract
 ========
 
-Purus sit amet luctus venenatis lectus magna fringilla. Condimentum id venenatis a condimentum vitae sapien. Auctor neque vitae tempus quam pellentesque nec nam aliquam. Eget egestas purus viverra accumsan in. Nam aliquam sem et tortor. Donec et odio pellentesque diam volutpat commodo. Odio pellentesque diam volutpat commodo sed egestas. Sit amet dictum sit amet justo. Pellentesque sit amet porttitor eget. Imperdiet sed euismod nisi porta lorem mollis aliquam ut. Quis varius quam quisque id diam vel quam elementum. Ornare lectus sit amet est placerat in. Vulputate dignissim suspendisse in est ante. Elit sed vulputate mi sit amet mauris. Egestas sed tempus urna et pharetra pharetra. Viverra tellus in hac habitasse platea dictumst vestibulum rhoncus.
+What changes in the hidden layers after a network has memorized the training
+set? We track accuracy, layer geometry and mutual information during training.
 
-Research publications
-===============================
-1. 
+Experiments
+===========
 
-Presentations at conferences on the topic of research
-================================================
-1. 
+Start with `addition modulo 113 <code/main.ipynb>`_.
+The `setup instructions <src/README.rst>`_ cover both Jupyter and Slurm.
 
-Software modules developed as part of the study
-======================================================
-1. A python package *mylib* with all implementation `here <https://github.com/intsystems/ProjectTemplate/tree/master/src>`_.
-2. A code with all experiment visualisation `here <https://github.comintsystems/ProjectTemplate/blob/master/code/main.ipynb>`_. Can use `colab <http://colab.research.google.com/github/intsystems/ProjectTemplate/blob/master/code/main.ipynb>`_.
+`Notebooks <code/>`_ | `Library <src/grokking/>`_ | `References <code/references.md>`_ |
+`Paper <paper/>`_ | `Slides <slides/>`_
+
+The library and notebooks are licensed under `Apache 2.0 <src/LICENSE>`_.
+The project template retains its `MIT license <LICENSE>`_.
