@@ -19,7 +19,7 @@ Start with `addition modulo 113 <code/main.ipynb>`_.
 The `setup instructions <src/README.rst>`_ cover both Jupyter and Slurm.
 
 `Notebooks <code/>`_ | `Library <src/grokking/>`_ | `References <code/references.md>`_ |
-`Paper <paper/>`_ | `Slides <slides/grokking.pdf>`_
+`Paper <paper/experiments.md>`_ | `Slides <slides/grokking.pdf>`_
 
 The library and notebooks are licensed under `Apache 2.0 <src/LICENSE>`_.
 The project template retains its `MIT license <LICENSE>`_.
